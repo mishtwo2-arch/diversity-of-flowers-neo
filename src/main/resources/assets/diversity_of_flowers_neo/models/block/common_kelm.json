@@ -1,0 +1,8 @@
+{
+  "parent": "diversity_of_flowers_neo:block/emissive_cross",
+  "textures": {
+    "particle": "diversity_of_flowers_neo:block/common_kelm",
+    "base": "diversity_of_flowers_neo:block/common_kelm_base",
+    "glow": "diversity_of_flowers_neo:block/common_kelm_glow"
+  }
+}

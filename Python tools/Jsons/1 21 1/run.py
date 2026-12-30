@@ -24,7 +24,7 @@ from generators.resource_io import configure, finish, validate_id, validate_reso
 MODID = "diversity_of_flowers_neo"
 
 flowers = [
-    "scarlet_kelm"
+    "common_kelm"
 ]
 
 # Путь к папке ресурсов проекта. None — определить автоматически.
@@ -39,10 +39,10 @@ OVERWRITE_EXISTING = False
 
 # ========== ОБЫЧНЫЕ ЦВЕТЫ ==========
 
-DO_ITEM_MODEL = True          # Модель предмета цветка
-DO_BLOCK_MODEL = True         # Модель блока цветка
-DO_BLOCKSTATES = True         # Состояния блока цветка
-DO_LOOT_TABLE = True          # Выпадение цветка при разрушении
+DO_ITEM_MODEL = False          # Модель предмета цветка
+DO_BLOCK_MODEL = False         # Модель блока цветка
+DO_BLOCKSTATES = False         # Состояния блока цветка
+DO_LOOT_TABLE = False          # Выпадение цветка при разрушении
 
 
 # ========== ВЫСОКИЕ ЦВЕТЫ ==========
@@ -57,11 +57,11 @@ DO_TALL_LOOT_TABLE = False          # Выпадение высокого цве
 # ========== ЦВЕТОЧНЫЕ ГОРШКИ ==========
 
 DO_POTTED_ITEM_MODEL = False    # Модель предмета заполненного горшка
-DO_POTTED_BLOCK_MODEL = True   # Модель блока заполненного горшка
-DO_POTTED_BLOCKSTATES = True   # Состояния блока заполненного горшка
-DO_POTTED_LOOT_TABLE = True    # Выпадение горшка и цветка при разрушении
-DO_POTTED_TAG = True           # Добавление блока в тег цветочных горшков
-DO_POTTED_ALL = True           # Создание всех необходимых ресурсов горшка
+DO_POTTED_BLOCK_MODEL = False   # Модель блока заполненного горшка
+DO_POTTED_BLOCKSTATES = False   # Состояния блока заполненного горшка
+DO_POTTED_LOOT_TABLE = False    # Выпадение горшка и цветка при разрушении
+DO_POTTED_TAG = False           # Добавление блока в тег цветочных горшков
+DO_POTTED_ALL = False           # Создание всех необходимых ресурсов горшка
 
 # Цветы, для которых не создаются горшки.
 NO_POTTED_FLOWERS = {"heart_flower", "abyss_s_sprout"}
@@ -69,14 +69,14 @@ NO_POTTED_FLOWERS = {"heart_flower", "abyss_s_sprout"}
 
 # ========== ГЕНЕРАЦИЯ В МИРЕ ==========
 
-DO_BIOME_MODIFIER = False       # Добавление цветка в определённые биомы
-DO_CONFIGURED_FEATURE = False   # Настройки размера и плотности группы цветов
-DO_PLACED_FEATURE = False       # Настройки частоты и условий появления цветов
+DO_BIOME_MODIFIER = True       # Добавление цветка в определённые биомы
+DO_CONFIGURED_FEATURE = True   # Настройки размера и плотности группы цветов
+DO_PLACED_FEATURE = True       # Настройки частоты и условий появления цветов
 
 
 # ========== ТЕГИ ==========
 
-DO_SMALL_FLOWER_TAGS = True    # Добавление одноблочного цветка в теги
+DO_SMALL_FLOWER_TAGS = False    # Добавление одноблочного цветка в теги
 DO_TALL_FLOWER_TAGS = False      # Добавление высокого цветка в теги
 
 

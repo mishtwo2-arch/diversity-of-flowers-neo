@@ -14,8 +14,8 @@ from datetime import datetime
 
 # ================= НАСТРОЙКИ =================
 ROOT_DIR = None              # None — папка скрипта; или r"M:\JavaProjects\MyMod"
-OLD_NAME = "kelm_common"      # Что заменить
-NEW_NAME = "scarlet_kelm"       # На что заменить
+OLD_NAME = "tegra"      # Что заменить
+NEW_NAME = "common_kelm"       # На что заменить
 
 DRY_RUN = False               # True — только показать изменения; False — применить
 RENAME_FILES = True          # Переименовывать файлы (включая PNG)

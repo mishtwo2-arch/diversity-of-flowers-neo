@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes":
+    "#minecraft:is_nether"
+  ,
+  "features": [
+    "diversity_of_flowers_neo:scarlet_kelm"
+  ],
+  "step": "vegetal_decoration"
+}

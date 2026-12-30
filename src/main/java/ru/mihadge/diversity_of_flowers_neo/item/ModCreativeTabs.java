@@ -91,7 +91,7 @@ public class ModCreativeTabs {
                         output.accept(ModItems.MOONFLOWER_ITEM);
                         output.accept(ModItems.CHRISTALIT_ITEM);
 
-                        output.accept(ModItems.TEGRA_ITEM);
+                        output.accept(ModItems.COMMON_KELM_ITEM);
                         output.accept(ModItems.SCARLET_KELM_ITEM);
 
                         //output.accept(ModItems.TEST_ITEM);

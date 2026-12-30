@@ -2,8 +2,8 @@
   "parent": "minecraft:item/generated",
   "loader": "neoforge:item_layers",
   "textures": {
-    "layer0": "diversity_of_flowers_neo:block/tegra_base",
-    "layer1": "diversity_of_flowers_neo:block/tegra_glow"
+    "layer0": "diversity_of_flowers_neo:block/common_kelm_base",
+    "layer1": "diversity_of_flowers_neo:block/common_kelm_glow"
   },
   "neoforge_data": {
     "layers": {

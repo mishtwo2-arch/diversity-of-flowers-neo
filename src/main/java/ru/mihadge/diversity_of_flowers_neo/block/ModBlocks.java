@@ -69,6 +69,18 @@ public class ModBlocks {
         );
     }
 
+    private static Block createNetherFlower() {
+        return new ModNetherFlower(
+                MobEffects.LUCK,
+                0.0F,
+                BlockBehaviour.Properties.of()
+                        .mapColor(MapColor.PLANT)
+                        .noCollission()
+                        .instabreak()
+                        .sound(SoundType.GRASS)
+                        .offsetType(BlockBehaviour.OffsetType.XZ)
+        );
+    }
 
     public static final DeferredBlock<Block> ASTER_DAISY =
             BLOCKS.register("aster_daisy",ModBlocks::createFlower);
@@ -373,14 +385,14 @@ public static final DeferredBlock<Block> ABYSS_S_SPROUT =
 
 
 
-    public static final DeferredBlock<Block> TEGRA =
-            BLOCKS.register("tegra",ModBlocks::createFlower);
+    public static final DeferredBlock<Block> COMMON_KELM =
+            BLOCKS.register("common_kelm",ModBlocks::createFlower);
 
-    public static final DeferredBlock<Block> POTTED_TEGRA =
-            BLOCKS.register("potted_tegra", () -> createPotted(TEGRA));
+    public static final DeferredBlock<Block> POTTED_COMMON_KELM =
+            BLOCKS.register("potted_common_kelm", () -> createPotted(COMMON_KELM));
 
     public static final DeferredBlock<Block> SCARLET_KELM =
-            BLOCKS.register("scarlet_kelm",ModBlocks::createFlower);
+            BLOCKS.register("scarlet_kelm", ModBlocks::createNetherFlower);
 
     public static final DeferredBlock<Block> POTTED_SCARLET_KELM =
             BLOCKS.register("potted_scarlet_kelm", () -> createPotted(SCARLET_KELM));
@@ -512,7 +524,7 @@ public static final DeferredBlock<Block> ABYSS_S_SPROUT =
                 pot.addPlant(MOUNTAIN_CORNFLOWER.getId(), POTTED_MOUNTAIN_CORNFLOWER);
                 pot.addPlant(ECLIPSE.getId(), POTTED_ECLIPSE);
 
-                pot.addPlant(TEGRA.getId(), POTTED_TEGRA);
+                pot.addPlant(COMMON_KELM.getId(), POTTED_COMMON_KELM);
                 pot.addPlant(SCARLET_KELM.getId(), POTTED_SCARLET_KELM);
 
             });
