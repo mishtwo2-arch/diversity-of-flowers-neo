@@ -1,1 +1,1 @@
-                        output.accept(ModItems.KELM_COMMON_ITEM);
+                        output.accept(ModItems.SCARLET_KELM_ITEM);
