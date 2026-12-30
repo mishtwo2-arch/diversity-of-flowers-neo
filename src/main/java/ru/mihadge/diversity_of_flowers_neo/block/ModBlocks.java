@@ -312,7 +312,7 @@ public class ModBlocks {
             BLOCKS.register("christalit",ModBlocks::createFlower);
 
     public static final DeferredBlock<Block> POTTED_CHRISTALIT =
-            BLOCKS.register("potted_christalit", () -> createPotted(BLUE_KIZ));
+            BLOCKS.register("potted_christalit", () -> createPotted(CHRISTALIT));
 
     public static final DeferredBlock<Block> FROIDEUR =
             BLOCKS.register("froideur",
@@ -328,7 +328,7 @@ public class ModBlocks {
                     ));
 
     public static final DeferredBlock<Block> POTTED_FROIDEUR =
-            BLOCKS.register("potted_froideur", () -> createPotted(BLUE_KIZ));
+            BLOCKS.register("potted_froideur", () -> createPotted(FROIDEUR));
 
     public static final DeferredBlock<Block> MOUNTAIN_CORNFLOWER =
             BLOCKS.register("mountain_cornflower",ModBlocks::createFlower);
@@ -480,7 +480,7 @@ public static final DeferredBlock<Block> ABYSS_S_SPROUT =
                 pot.addPlant(YELLOW_ANEMONE.getId(), POTTED_YELLOW_ANEMONE);
                 pot.addPlant(ALMIUS.getId(), POTTED_ALMIUS);
                 pot.addPlant(BLUE_PERIWINKLE.getId(), POTTED_BLUE_PERIWINKLE);
-                pot.addPlant(HEART_FLOWER.getId(), POTTED_HEART_FLOWER);
+                // Heart Flower must not be planted in pots. Keep the legacy block for old worlds.
                 pot.addPlant(PURPLE_PERIWINKLE.getId(), POTTED_PURPLE_PERIWINKLE);
                 pot.addPlant(RED_PERIWINKLE.getId(), POTTED_RED_PERIWINKLE);
                 pot.addPlant(RED_FAGUSA.getId(), POTTED_RED_FAGUSA);
