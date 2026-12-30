@@ -91,6 +91,8 @@ public class ModCreativeTabs {
                         output.accept(ModItems.MOONFLOWER_ITEM);
                         output.accept(ModItems.CHRISTALIT_ITEM);
 
+                        output.accept(ModItems.TEGRA_ITEM);
+
                         //output.accept(ModItems.TEST_ITEM);
 
                         //output.accept(ModItems.ABYSS_ITEM);

@@ -1,0 +1,4 @@
+    public static final DeferredItem<Item> TEGRA_ITEM =
+            ITEMS.register("tegra",
+                    () -> new BlockItem(ModBlocks.TEGRA.get(), new Item.Properties())
+            );

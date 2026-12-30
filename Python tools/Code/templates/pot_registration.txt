@@ -1,0 +1,1 @@
+                pot.addPlant({NAME_UPPER}.getId(), POTTED_{NAME_UPPER});

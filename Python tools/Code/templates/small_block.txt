@@ -1,0 +1,2 @@
+    public static final DeferredBlock<Block> {NAME_UPPER} =
+            BLOCKS.register("{NAME}",ModBlocks::createFlower);

@@ -1,9 +1,8 @@
-import json
-from pathlib import Path
+from generators.resource_io import resource_path, queue_json
 
 
 def generate_tall_block_model_top(name, modid):
-    file_path = Path(f"../../../src/main/resources/assets/{modid}/models/block/{name}_top.json")
+    file_path = resource_path(f"assets/{modid}/models/block/{name}_top.json")
 
     data =  {
         "parent": "minecraft:block/cross",
@@ -14,7 +13,4 @@ def generate_tall_block_model_top(name, modid):
     }
 
 
-    with open(file_path, "w", encoding="utf-8") as file:
-        json.dump(data, file, indent=2)
-
-    print(f"[ITEM MODEL] {file_path}")
+    queue_json(file_path, data)

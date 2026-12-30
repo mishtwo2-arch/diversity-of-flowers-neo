@@ -1,9 +1,8 @@
-import json
-from pathlib import Path
+from generators.resource_io import resource_path, queue_json
 
 
 def generate_placed_feature(name, modid):
-    file_path = Path(f"../../../src/main/resources/data/{modid}/worldgen/placed_feature/{name}.json")
+    file_path = resource_path(f"data/{modid}/worldgen/placed_feature/{name}.json")
 
     data = {
         "feature": f"{modid}:{name}",
@@ -26,7 +25,4 @@ def generate_placed_feature(name, modid):
     }
 
 
-    with open(file_path, "w", encoding="utf-8") as file:
-        json.dump(data, file, indent=2)
-
-    print(f"[ITEM MODEL] {file_path}")
+    queue_json(file_path, data)

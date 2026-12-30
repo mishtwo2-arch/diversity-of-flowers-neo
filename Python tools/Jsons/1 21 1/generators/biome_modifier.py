@@ -1,8 +1,7 @@
-import json
-from pathlib import Path
+from generators.resource_io import resource_path, queue_json
 
 def generate_biome_modifier(name, modid):
-    file_path = Path(f"../../../src/main/resources/data/{modid}/neoforge/biome_modifier/{name}.json")
+    file_path = resource_path(f"data/{modid}/neoforge/biome_modifier/{name}.json")
 
     data = {
         "type": "neoforge:add_features",
@@ -15,11 +14,5 @@ def generate_biome_modifier(name, modid):
         "step": "vegetal_decoration"
     }
 
-    file_path.parent.mkdir(parents=True, exist_ok=True)
 
-    with open(file_path, "w", encoding="utf-8") as file:
-        json.dump(data, file, indent=2)
-
-    print(f"[ITEM MODEL] {file_path}")
-
-    print(file_path.resolve())
+    queue_json(file_path, data)

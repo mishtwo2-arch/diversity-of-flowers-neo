@@ -372,6 +372,17 @@ public static final DeferredBlock<Block> ABYSS_S_SPROUT =
             BLOCKS.register("potted_snow_dandelion", () -> createPotted(SNOW_DANDELION));
 
 
+
+    public static final DeferredBlock<Block> TEGRA =
+            BLOCKS.register("tegra",ModBlocks::createFlower);
+
+    public static final DeferredBlock<Block> POTTED_TEGRA =
+            BLOCKS.register("potted_tegra", () -> createPotted(TEGRA));
+
+
+
+
+
     public static final DeferredBlock<Block> ASHEN_SAGE =
             BLOCKS.register("ashen_sage",
                     () -> new ModSnowTallFlower(
@@ -480,7 +491,7 @@ public static final DeferredBlock<Block> ABYSS_S_SPROUT =
                 pot.addPlant(YELLOW_ANEMONE.getId(), POTTED_YELLOW_ANEMONE);
                 pot.addPlant(ALMIUS.getId(), POTTED_ALMIUS);
                 pot.addPlant(BLUE_PERIWINKLE.getId(), POTTED_BLUE_PERIWINKLE);
-                // Heart Flower must not be planted in pots. Keep the legacy block for old worlds.
+
                 pot.addPlant(PURPLE_PERIWINKLE.getId(), POTTED_PURPLE_PERIWINKLE);
                 pot.addPlant(RED_PERIWINKLE.getId(), POTTED_RED_PERIWINKLE);
                 pot.addPlant(RED_FAGUSA.getId(), POTTED_RED_FAGUSA);
@@ -494,6 +505,8 @@ public static final DeferredBlock<Block> ABYSS_S_SPROUT =
                 pot.addPlant(FROIDEUR.getId(), POTTED_FROIDEUR);
                 pot.addPlant(MOUNTAIN_CORNFLOWER.getId(), POTTED_MOUNTAIN_CORNFLOWER);
                 pot.addPlant(ECLIPSE.getId(), POTTED_ECLIPSE);
+
+                pot.addPlant(TEGRA.getId(), POTTED_TEGRA);
 
             });
         });

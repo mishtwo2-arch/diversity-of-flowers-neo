@@ -309,6 +309,11 @@ public class ModItems {
             ITEMS.register("test",
                     () -> new BlockItem(ModBlocks.TEST.get(), new Item.Properties()));
 
+    public static final DeferredItem<Item> TEGRA_ITEM =
+            ITEMS.register("tegra",
+                    () -> new BlockItem(ModBlocks.TEGRA.get(), new Item.Properties())
+            );
+
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

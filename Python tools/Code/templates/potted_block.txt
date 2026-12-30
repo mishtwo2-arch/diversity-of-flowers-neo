@@ -1,0 +1,2 @@
+    public static final DeferredBlock<Block> POTTED_{NAME_UPPER} =
+            BLOCKS.register("potted_{NAME}", () -> createPotted({NAME_UPPER}));

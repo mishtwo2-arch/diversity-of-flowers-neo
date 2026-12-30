@@ -1,0 +1,4 @@
+    public static final DeferredItem<Item> {NAME_UPPER}_ITEM =
+            ITEMS.register("{NAME}",
+                    () -> new BlockItem(ModBlocks.{NAME_UPPER}.get(), new Item.Properties())
+            );
