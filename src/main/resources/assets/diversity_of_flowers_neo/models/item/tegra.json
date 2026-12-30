@@ -1,6 +1,17 @@
 {
-  "parent": "item/generated",
+  "parent": "minecraft:item/generated",
+  "loader": "neoforge:item_layers",
   "textures": {
-    "layer0": "diversity_of_flowers_neo:block/tegra"
+    "layer0": "diversity_of_flowers_neo:block/tegra_base",
+    "layer1": "diversity_of_flowers_neo:block/tegra_glow"
+  },
+  "neoforge_data": {
+    "layers": {
+      "1": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    }
   }
 }

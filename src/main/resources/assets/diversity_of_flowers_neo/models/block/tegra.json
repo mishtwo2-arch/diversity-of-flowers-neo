@@ -1,8 +1,8 @@
 {
-  "parent": "block/cross",
+  "parent": "diversity_of_flowers_neo:block/emissive_cross",
   "textures": {
-    "cross": "diversity_of_flowers_neo:block/tegra",
-    "particle": "diversity_of_flowers_neo:block/tegra"
-  },
-  "render_type": "cutout"
+    "particle": "diversity_of_flowers_neo:block/tegra",
+    "base": "diversity_of_flowers_neo:block/tegra_base",
+    "glow": "diversity_of_flowers_neo:block/tegra_glow"
+  }
 }
