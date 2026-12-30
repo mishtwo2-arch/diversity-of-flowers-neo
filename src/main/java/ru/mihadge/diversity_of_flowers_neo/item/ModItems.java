@@ -314,6 +314,11 @@ public class ModItems {
                     () -> new BlockItem(ModBlocks.TEGRA.get(), new Item.Properties())
             );
 
+    public static final DeferredItem<Item> KELM_COMMON_ITEM =
+            ITEMS.register("kelm_common",
+                    () -> new BlockItem(ModBlocks.KELM_COMMON.get(), new Item.Properties())
+            );
+
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

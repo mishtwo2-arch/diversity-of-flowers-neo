@@ -24,7 +24,7 @@ from generators.resource_io import configure, finish, validate_id, validate_reso
 MODID = "diversity_of_flowers_neo"
 
 flowers = [
-    "tegra"
+    "kelm_common"
 ]
 
 # Путь к папке ресурсов проекта. None — определить автоматически.

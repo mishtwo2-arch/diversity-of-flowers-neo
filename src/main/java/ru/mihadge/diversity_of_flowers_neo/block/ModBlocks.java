@@ -379,6 +379,12 @@ public static final DeferredBlock<Block> ABYSS_S_SPROUT =
     public static final DeferredBlock<Block> POTTED_TEGRA =
             BLOCKS.register("potted_tegra", () -> createPotted(TEGRA));
 
+    public static final DeferredBlock<Block> KELM_COMMON =
+            BLOCKS.register("kelm_common",ModBlocks::createFlower);
+
+    public static final DeferredBlock<Block> POTTED_KELM_COMMON =
+            BLOCKS.register("potted_kelm_common", () -> createPotted(KELM_COMMON));
+
 
 
 
@@ -507,6 +513,7 @@ public static final DeferredBlock<Block> ABYSS_S_SPROUT =
                 pot.addPlant(ECLIPSE.getId(), POTTED_ECLIPSE);
 
                 pot.addPlant(TEGRA.getId(), POTTED_TEGRA);
+                pot.addPlant(KELM_COMMON.getId(), POTTED_KELM_COMMON);
 
             });
         });

@@ -92,6 +92,7 @@ public class ModCreativeTabs {
                         output.accept(ModItems.CHRISTALIT_ITEM);
 
                         output.accept(ModItems.TEGRA_ITEM);
+                        output.accept(ModItems.KELM_COMMON_ITEM);
 
                         //output.accept(ModItems.TEST_ITEM);
 
