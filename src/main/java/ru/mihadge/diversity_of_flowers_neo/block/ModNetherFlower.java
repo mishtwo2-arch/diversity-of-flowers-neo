@@ -13,6 +13,9 @@ import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.Vec3;
 
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.LivingEntity;
+
 public class ModNetherFlower extends FlowerBlock {
 
     public ModNetherFlower(Holder<MobEffect> effect, float duration,
@@ -42,6 +45,20 @@ public class ModNetherFlower extends FlowerBlock {
                     pos.getZ() + 0.5 + offset.z,
                     0.0, 0.02, 0.0
             );
+        }
+    }
+
+    @Override
+    protected void entityInside(BlockState state, Level level,
+                                BlockPos pos, Entity entity) {
+
+        super.entityInside(state, level, pos, entity);
+
+        if (!level.isClientSide
+                && entity instanceof LivingEntity
+                && !entity.isSteppingCarefully()) {
+
+            entity.hurt(level.damageSources().hotFloor(), 1.0F);
         }
     }
 
