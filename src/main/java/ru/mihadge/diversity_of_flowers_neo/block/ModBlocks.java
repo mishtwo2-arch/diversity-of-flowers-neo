@@ -82,6 +82,19 @@ public class ModBlocks {
         );
     }
 
+    private static Block createTrapEndFlower() {
+        return new ModTrapEndFlower(
+                MobEffects.LUCK,
+                0.0F,
+                BlockBehaviour.Properties.of()
+                        .mapColor(MapColor.PLANT)
+                        .noCollission()
+                        .instabreak()
+                        .sound(SoundType.GRASS)
+                        .offsetType(BlockBehaviour.OffsetType.XZ)
+        );
+    }
+
     public static final DeferredBlock<Block> ASTER_DAISY =
             BLOCKS.register("aster_daisy",ModBlocks::createFlower);
 
@@ -398,6 +411,11 @@ public static final DeferredBlock<Block> ABYSS_S_SPROUT =
             BLOCKS.register("potted_scarlet_kelm", () -> createPotted(SCARLET_KELM));
 
 
+    public static final DeferredBlock<Block> KELM_TRAP =
+            BLOCKS.register("kelm_trap", ModBlocks::createTrapEndFlower);
+
+    public static final DeferredBlock<Block> POTTED_KELM_TRAP =
+            BLOCKS.register("potted_kelm_trap", () -> createPotted(KELM_TRAP));
 
 
 
@@ -526,6 +544,7 @@ public static final DeferredBlock<Block> ABYSS_S_SPROUT =
 
                 pot.addPlant(COMMON_KELM.getId(), POTTED_COMMON_KELM);
                 pot.addPlant(SCARLET_KELM.getId(), POTTED_SCARLET_KELM);
+                pot.addPlant(KELM_TRAP.getId(), POTTED_KELM_TRAP);
 
             });
         });

@@ -93,6 +93,7 @@ public class ModCreativeTabs {
 
                         output.accept(ModItems.COMMON_KELM_ITEM);
                         output.accept(ModItems.SCARLET_KELM_ITEM);
+                        output.accept(ModItems.KELM_TRAP_ITEM);
 
                         //output.accept(ModItems.TEST_ITEM);
 

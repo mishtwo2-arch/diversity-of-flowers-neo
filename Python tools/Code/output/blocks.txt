@@ -1,11 +1,11 @@
 // Вставить объявления в класс ModBlocks, вне методов.
 
-    public static final DeferredBlock<Block> SCARLET_KELM =
-            BLOCKS.register("scarlet_kelm",ModBlocks::createFlower);
+    public static final DeferredBlock<Block> KELM_TRAP =
+            BLOCKS.register("kelm_trap",ModBlocks::createFlower);
 
-    public static final DeferredBlock<Block> POTTED_SCARLET_KELM =
-            BLOCKS.register("potted_scarlet_kelm", () -> createPotted(SCARLET_KELM));
+    public static final DeferredBlock<Block> POTTED_KELM_TRAP =
+            BLOCKS.register("potted_kelm_trap", () -> createPotted(KELM_TRAP));
 
 // Отдельно вставить строки ниже в event.enqueueWork, после объявления pot.
 
-                pot.addPlant(SCARLET_KELM.getId(), POTTED_SCARLET_KELM);
+                pot.addPlant(KELM_TRAP.getId(), POTTED_KELM_TRAP);

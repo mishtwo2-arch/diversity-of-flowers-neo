@@ -319,6 +319,12 @@ public class ModItems {
                     () -> new BlockItem(ModBlocks.SCARLET_KELM.get(), new Item.Properties())
             );
 
+    public static final DeferredItem<Item> KELM_TRAP_ITEM =
+            ITEMS.register("kelm_trap",
+                    () -> new BlockItem(ModBlocks.KELM_TRAP.get(), new Item.Properties())
+            );
+
+
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
