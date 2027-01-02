@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_end",
+  "features": [
+    "diversity_of_flowers_neo:kelm_trap"
+  ],
+  "step": "vegetal_decoration"
+}
