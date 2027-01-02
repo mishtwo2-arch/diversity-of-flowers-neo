@@ -51,6 +51,7 @@ public class DiversityOfFlowersNeo {
         ModCreativeTabs.register(modEventBus);
         ModItemCreativeTabs.register(modEventBus);
         ModEndCreativeTabs.register(modEventBus);
+        ModNetherCreativeTabs.register(modEventBus);
         ModFeatures.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(this);

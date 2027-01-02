@@ -227,6 +227,15 @@
   "advancements.diversity_of_flowers_neo.end_curiosity.description": "Найдите редкие цветы на наиболее плодородных частях энда — хорусовых полях",
 
   "advancements.diversity_of_flowers_neo.blooming_gemstone.title": "Цветущий самоцвет",
-  "advancements.diversity_of_flowers_neo.blooming_gemstone.description": "Найдите цветок, растущий только над жеодами аметиста"
+  "advancements.diversity_of_flowers_neo.blooming_gemstone.description": "Найдите цветок, растущий только над жеодами аметиста",
+
+  "block.diversity_of_flowers_neo.common_kelm": "Обычный кельм",
+  "item.diversity_of_flowers_neo.common_kelm": "Обычный кельм",
+
+  "block.diversity_of_flowers_neo.scarlet_kelm": "Багровый кельм",
+  "item.diversity_of_flowers_neo.scarlet_kelm": "Багровый кельм",
+
+  "block.diversity_of_flowers_neo.kelm_trap": "Кельм-ловушка",
+  "item.diversity_of_flowers_neo.kelm_trap": "Кельм-ловушка"
 
 }

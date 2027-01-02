@@ -229,6 +229,17 @@
   "advancements.diversity_of_flowers_neo.end_curiosity.description": "Find rare flowers in the most fertile parts of the End — the end highlands",
 
   "advancements.diversity_of_flowers_neo.blooming_gemstone.title": "Blooming gemstone",
-  "advancements.diversity_of_flowers_neo.blooming_gemstone.description": "Find the flower that grows only above amethyst geodes"
+  "advancements.diversity_of_flowers_neo.blooming_gemstone.description": "Find the flower that grows only above amethyst geodes",
+
+  "block.diversity_of_flowers_neo.common_kelm": "Common Kelm",
+  "item.diversity_of_flowers_neo.common_kelm": "Common Kelm",
+
+  "block.diversity_of_flowers_neo.scarlet_kelm": "Scarlet Kelm",
+  "item.diversity_of_flowers_neo.scarlet_kelm": "Scarlet Kelm",
+
+  "block.diversity_of_flowers_neo.kelm_trap": "Kelm-Trap",
+  "item.diversity_of_flowers_neo.kelm_trap": "Kelm-Trap",
+
+  "itemGroup.diversity_of_flowers_neo_nether": "Diversity Of Flowers Neo Nether"
 
 }

@@ -1,8 +1,20 @@
 {
-  "parent": "minecraft:block/flower_pot_cross",
+  "loader": "neoforge:composite",
   "textures": {
-    "cross": "diversity_of_flowers_neo:block/scarlet_kelm",
-    "plant": "diversity_of_flowers_neo:block/scarlet_kelm"
+    "particle": "minecraft:block/flower_pot"
   },
-  "render_type": "cutout"
+  "children": {
+    "pot": {
+      "parent": "minecraft:block/flower_pot"
+    },
+    "plant": {
+      "parent": "diversity_of_flowers_neo:block/scarlet_kelm",
+      "render_type": "minecraft:cutout",
+      "transform": {
+        "scale": [0.75, 0.75, 0.75],
+        "translation": [0.125, 0.25, 0.125],
+        "origin": "corner"
+      }
+    }
+  }
 }

@@ -20,6 +20,7 @@ public class ModEndCreativeTabs {
                         output.accept(ModItems.ABYSS_ITEM);
                         output.accept(ModItems.ABYSS_S_SPROUT_ITEM);
                         output.accept(ModItems.ECLIPSE_ITEM);
+                        output.accept(ModItems.KELM_TRAP_ITEM);
 
                     })
                     .build());
